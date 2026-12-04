@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沿邊緣奔跑 EDGEWISE｜合本試閱與預購</title>
+<meta name="description" content="《沿邊緣奔跑 EDGEWISE》合本試閱與預購">
+<meta property="og:title" content="沿邊緣奔跑 EDGEWISE｜合本試閱與預購">
+<meta property="og:image" content="assets/bookcover.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%238ca5bf'/%3E%3Ctext x='16' y='23' font-size='18' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%231b1918'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@300;400&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   色彩與字型：要調整整體感覺，改這裡就好
+   ============================================================ */
+:root{
+  --blue:#8ca5bf;        /* 封面背景色 */
+  --blue-deep:#7189a3;
+  --blue-soft:#a3b7cb;
+  --ink:#1b1918;         /* 墨黑 */
+  --paper:#efeeea;       /* 內頁紙色 */
+  --paper-2:#e4e2dc;
+  --moon:#f3e3bd;        /* 月亮奶油黃 */
+  --white:#fbfbf8;
+  --line:rgba(27,25,24,.18);
+
+  --f-hand:"LXGW WenKai TC","BiauKai","DFKai-SB","標楷體",serif;   /* 手寫感標題 */
+  --f-kai:"BiauKai","DFKai-SB","標楷體","TW-Kai","LXGW WenKai TC",serif; /* 標楷體段落 */
+  --f-serif:"Noto Serif TC","Songti TC","PMingLiU",serif;          /* 小說內文 */
+  --f-sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --f-en:"Outfit","Noto Sans TC",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--blue);color:var(--ink);font-family:var(--f-sans);font-weight:400;line-height:1.8;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+
+/* 顆粒質感 */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- 導覽列 ---------- */
+.nav{position:fixed;top:0;inset-inline:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;transition:background .3s, box-shadow .3s}
+.nav.scrolled{background:rgba(140,165,191,.92);backdrop-filter:blur(6px);box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--f-en);font-weight:800;letter-spacing:.04em}
+.pix{display:inline-grid;grid-template-columns:7px 9px;grid-template-rows:9px 7px;flex:none}
+.pix::before{content:"";grid-column:2;grid-row:1;background:var(--ink)}
+.pix::after{content:"";grid-column:1;grid-row:2;background:var(--ink)}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.9rem;letter-spacing:.12em}
+.nav ul a{text-decoration:none;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:1px;background:currentColor;transition:right .25s}
+.nav ul a:hover::after{right:0}
+.nav .cta{border:1px solid var(--ink);padding:4px 14px;border-radius:999px}
+.nav .cta::after{display:none}
+.nav .cta:hover{background:var(--ink);color:var(--blue)}
+@media (max-width:760px){.nav ul li:not(.keep){display:none}}
+
+/* ---------- 首頁主視覺 ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;padding:110px 0 0}
+.hero-inner{position:relative;width:min(1180px,100% - 48px);margin-inline:auto;min-height:calc(100svh - 110px)}
+.title-block{position:relative;display:inline-block;z-index:2;margin-left:clamp(0px,8vw,110px)}
+.title-en{font-family:var(--f-en);font-weight:800;font-size:clamp(3.4rem,11vw,9.5rem);line-height:.86;letter-spacing:-.01em;margin:0}
+.title-hand{position:absolute;left:20%;top:66%;width:87%;max-width:none;pointer-events:none}
+.moons{position:absolute;left:0;top:clamp(250px,34vh,330px);width:22px}
+.v-title{position:absolute;z-index:2;left:64px;top:clamp(250px,34vh,330px);writing-mode:vertical-rl;letter-spacing:.5em;font-size:1.05rem;font-weight:500}
+.star{position:absolute;right:clamp(40px,14vw,220px);top:clamp(300px,40vh,380px);width:clamp(150px,17vw,230px)}
+.hero-row{position:absolute;right:0;bottom:28px;display:flex;flex-direction:column;align-items:flex-end;gap:26px;z-index:3}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-foot{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:.9rem;letter-spacing:.2em;justify-content:flex-end}
+.wave{position:absolute;left:0;bottom:0;width:min(620px,48vw);z-index:1;pointer-events:none}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font-size:.95rem;letter-spacing:.16em;background:transparent;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:var(--ink);color:var(--blue);transform:translateY(-2px)}
+.btn.solid{background:var(--ink);color:var(--white)}
+.btn.solid:hover{background:var(--white);color:var(--ink)}
+@media (max-width:900px){
+  .hero{min-height:0}
+  .hero-inner{min-height:0;padding-bottom:calc(min(520px,92vw) * .6 + 40px)}
+  .title-block{margin-left:0}
+  .moons{top:clamp(250px,62vw,300px);width:14px}
+  .v-title{display:none}
+  .star{right:0;top:auto;bottom:calc(min(520px,92vw) * .6 - 10px);width:110px;z-index:2}
+  .hero-row{position:relative;right:auto;bottom:auto;align-items:flex-start;margin:120px 0 0 40px}
+  .hero-foot{justify-content:flex-start;font-size:.82rem;gap:4px 18px}
+  .wave{width:min(520px,92vw);left:-12px}
+}
+
+/* ---------- 區塊共用 ---------- */
+section{position:relative}
+.sec{padding:120px 0}
+.sec-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:48px}
+.sec-head h2{margin:0;font-family:var(--f-en);font-weight:800;font-size:clamp(2rem,5vw,3.2rem);line-height:1;letter-spacing:.01em}
+.sec-head .zh{writing-mode:vertical-rl;font-size:.95rem;font-weight:500;letter-spacing:.1em;line-height:1.1;margin-bottom:.1em}
+.sec-head .note{margin-left:auto;font-size:.85rem;letter-spacing:.14em;opacity:.75}
+.dashes{height:76px;width:220px;background-image:radial-gradient(ellipse 2.5px 6px at center,var(--white) 96%,transparent 100%);background-size:22px 24px;opacity:.9}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- 導讀 ---------- */
+.preface{max-width:860px}
+.sheet{background:var(--paper);padding:clamp(28px,6vw,72px);position:relative;box-shadow:0 30px 60px -30px rgba(27,25,24,.35)}
+.sheet .running{display:flex;justify-content:space-between;font-size:.78rem;letter-spacing:.3em;opacity:.6;margin-bottom:40px}
+.sheet h3{font-family:var(--f-serif);font-weight:600;font-size:1.6rem;margin:0 0 6px;letter-spacing:.08em}
+.sheet .byline{font-size:.9rem;letter-spacing:.2em;margin:0 0 40px;opacity:.75}
+.sheet p{font-family:var(--f-serif);font-size:1.04rem;line-height:2.15;margin:0 0 1.2em;text-align:justify;text-indent:2em;letter-spacing:.03em}
+.sheet p.last{margin-bottom:0}
+.preface aside{position:sticky;top:120px;display:grid;gap:28px}
+.pull{font-family:var(--f-hand);font-size:1.5rem;line-height:1.7;margin:0;letter-spacing:.06em}
+.pull small{display:block;font-family:var(--f-sans);font-size:.8rem;letter-spacing:.18em;margin-top:10px;opacity:.75}
+.theme-chip{border:1px solid var(--ink);padding:18px 20px;font-size:.92rem;line-height:1.9}
+.theme-chip b{display:block;font-family:var(--f-en);font-size:.75rem;letter-spacing:.3em;margin-bottom:4px}
+@media (max-width:900px){.preface{grid-template-columns:1fr}.preface aside{position:static}}
+
+/* ---------- 書籍設計 ---------- */
+.book-cover{box-shadow:0 40px 70px -40px rgba(27,25,24,.6)}
+.book-cover button{display:block;width:100%;padding:0;border:0;background:none}
+.cap{display:flex;justify-content:space-between;gap:16px;font-size:.82rem;letter-spacing:.2em;margin-top:12px}
+.cap span:last-child{font-family:var(--f-en);opacity:.75}
+.gallery{position:relative}
+.stage{position:relative;background:rgba(27,25,24,.08)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;outline:none}
+.track::-webkit-scrollbar{display:none}
+.slide{--sh:clamp(280px,62vh,640px);--sp:clamp(12px,2.5vw,28px);flex:0 0 100%;min-width:0;scroll-snap-align:center;display:grid;place-items:center;height:var(--sh);padding:var(--sp)}
+.slide button{border:0;padding:0;background:none;height:100%;width:100%;display:grid;place-items:center;cursor:zoom-in}
+.slide img{max-width:100%;max-height:calc(var(--sh) - 2 * var(--sp));width:auto;height:auto;object-fit:contain;box-shadow:0 24px 50px -30px rgba(27,25,24,.6)}
+.nav-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:rgba(239,238,234,.85);font-family:var(--f-en);font-size:1.1rem;display:grid;place-items:center;transition:background .2s,color .2s,opacity .2s}
+.nav-btn:hover{background:var(--ink);color:var(--paper)}
+.nav-btn:disabled{opacity:.25;cursor:default;background:rgba(239,238,234,.85);color:var(--ink)}
+.nav-btn.prev{left:14px}.nav-btn.next{right:14px}
+.g-cap{display:flex;justify-content:space-between;gap:16px;font-size:.85rem;letter-spacing:.2em;margin:14px 0}
+.g-cap span:last-child{font-family:var(--f-en)}
+.thumbs{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin}
+.thumb{flex:0 0 auto;height:78px;padding:0;border:2px solid transparent;background:var(--paper);opacity:.55;transition:opacity .2s,border-color .2s}
+.thumb img{height:100%;width:auto}
+.thumb:hover{opacity:.85}
+.thumb[aria-current="true"]{opacity:1;border-color:var(--ink)}
+@media (max-width:640px){.slide{--sh:clamp(220px,62vw,360px)}.nav-btn{width:36px;height:36px}.thumb{height:56px}}
+.mockups{display:grid;grid-template-columns:1fr 2fr;gap:24px;margin-bottom:24px}
+.mockup button{display:block;width:100%;padding:0;border:0;background:none}
+@media (max-width:760px){.mockups{grid-template-columns:1fr}}
+.spreads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.spread button{display:block;width:100%;padding:0;border:0;background:var(--paper);overflow:hidden}
+.spread img{transition:transform .5s ease}
+.spread button:hover img{transform:scale(1.03)}
+@media (max-width:760px){.spreads{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.spread{scroll-snap-align:start;min-width:0}}
+
+/* ---------- 基本資訊 ---------- */
+.specs{display:grid;grid-template-columns:1fr 1.2fr;border:1px solid var(--ink);background:rgba(251,251,248,.12)}
+.specs-l{padding:40px;border-right:1px solid var(--ink);display:flex;flex-direction:column;justify-content:space-between;gap:40px;position:relative}
+.specs-l h3{font-family:var(--f-hand);font-weight:400;font-size:2.4rem;margin:0;line-height:1.2;letter-spacing:.06em}
+.specs-l .en{font-family:var(--f-en);font-weight:800;letter-spacing:.08em;font-size:1.1rem}
+.stamp{align-self:flex-start;border:2px solid var(--ink);padding:4px 14px;font-size:.85rem;letter-spacing:.3em;transform:rotate(-4deg)}
+.specs dl{margin:0}
+.specs .row{display:grid;grid-template-columns:7em 1fr;border-bottom:1px solid var(--line);padding:18px 32px;align-items:baseline}
+.specs .row:last-child{border-bottom:0}
+.specs dt{font-size:.85rem;letter-spacing:.3em;opacity:.75}
+.specs dd{margin:0;font-size:1.05rem;letter-spacing:.06em}
+.tbd{display:inline-block;padding:0 8px;background:var(--ink);color:var(--blue-soft);font-size:.78rem;letter-spacing:.2em;margin-left:6px;vertical-align:2px}
+@media (max-width:760px){.specs{grid-template-columns:1fr}.specs-l{border-right:0;border-bottom:1px solid var(--ink)}.specs .row{padding:16px 22px}}
+
+/* ---------- 作品試閱：檔案夾 ---------- */
+.files{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 28px;padding-top:30px}
+.folder{position:relative;cursor:pointer;outline:none;transition:transform .35s ease}
+.folder .tab{position:absolute;top:-30px;left:0;height:31px;padding:0 18px;display:flex;align-items:center;gap:8px;background:var(--paper-2);font-family:var(--f-en);font-size:.75rem;letter-spacing:.24em;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 100%,0 100%);padding-right:30px}
+.folder .peek{position:absolute;left:14px;right:14px;top:-10px;height:60px;background:var(--white);transition:transform .35s ease;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.folder .peek::before{content:"";position:absolute;left:14px;right:40%;top:14px;height:1px;background:var(--line);box-shadow:0 8px 0 var(--line),0 16px 0 var(--line)}
+.folder .body{position:relative;background:var(--paper);min-height:250px;padding:28px 26px 24px;display:flex;flex-direction:column;box-shadow:0 22px 40px -28px rgba(27,25,24,.55)}
+.folder:hover,.folder:focus-visible{transform:translateY(-6px)}
+.folder:hover .peek,.folder:focus-visible .peek{transform:translateY(-18px)}
+.folder:focus-visible .body{outline:2px solid var(--ink);outline-offset:4px}
+.folder .no{font-family:var(--f-en);font-weight:800;font-size:2.6rem;line-height:1;opacity:.12;position:absolute;right:20px;top:18px}
+.folder h3{font-family:var(--f-serif);font-weight:600;font-size:1.45rem;line-height:1.45;margin:0 0 14px;letter-spacing:.06em;padding-right:24px}
+.who{position:relative;align-self:flex-start;border:0;background:none;padding:0;font-size:.95rem;letter-spacing:.2em;border-bottom:1px dotted var(--ink)}
+.who .bio{position:absolute;left:-10px;bottom:calc(100% + 12px);width:min(300px,76vw);background:var(--ink);color:var(--paper);padding:16px 18px;font-size:.86rem;line-height:1.85;letter-spacing:.04em;text-align:left;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s,transform .2s,visibility .2s;z-index:20;cursor:default;white-space:normal}
+.who .bio::after{content:"";position:absolute;left:24px;top:100%;border:8px solid transparent;border-top-color:var(--ink)}
+.who .bio b{display:block;font-family:var(--f-en);font-size:.7rem;letter-spacing:.3em;opacity:.6;margin-bottom:4px;font-weight:400}
+.who:hover .bio,.who:focus-visible .bio,.who.open .bio{opacity:1;visibility:visible;transform:none}
+.folder .open-hint{margin-top:auto;padding-top:26px;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;letter-spacing:.24em;border-top:1px solid var(--line)}
+.folder .open-hint .arr{font-family:var(--f-en);transition:transform .25s}
+.folder:hover .arr{transform:translateX(5px)}
+/* 機密檔案 */
+.folder.secret .tab{background:var(--ink);color:var(--blue-soft)}
+.folder.secret .body{background:var(--ink);color:var(--paper)}
+.folder.secret .peek{background:#3a3633}
+.folder.secret .no{opacity:.2}
+.folder.secret .open-hint{border-color:rgba(239,238,234,.2)}
+.redact{display:inline-block;height:.95em;background:var(--paper);vertical-align:-2px}
+.classified{position:absolute;right:16px;bottom:72px;border:2px solid #c9b48a;color:#c9b48a;font-family:var(--f-en);font-weight:600;font-size:.82rem;letter-spacing:.32em;padding:4px 10px;transform:rotate(-8deg);opacity:.9}
+.classified small{display:block;font-family:var(--f-sans);font-size:.7rem;letter-spacing:.4em;text-align:center}
+@media (max-width:900px){.files{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.files{grid-template-columns:1fr}}
+.files-note{margin-top:46px;font-size:.88rem;letter-spacing:.12em;opacity:.8}
+
+/* ---------- 試閱閱讀視窗 ---------- */
+.reader{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:rgba(27,25,24,.55);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.reader.show{opacity:1;visibility:visible}
+.reader-card{width:min(980px,100%);height:min(860px,calc(100svh - 48px));display:flex;flex-direction:column;background:var(--paper);box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transform:translateY(20px);transition:transform .35s ease}
+.reader.show .reader-card{transform:none}
+.r-top{display:flex;align-items:center;gap:12px;padding:14px 22px;border-bottom:1px solid var(--line);font-size:.8rem;letter-spacing:.22em}
+.r-top .fileno{font-family:var(--f-en);font-weight:600}
+.r-top .sp{flex:1}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:none;padding:4px 12px;font-size:.78rem;letter-spacing:.16em}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.iconbtn{border:1px solid var(--ink);background:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-en);font-size:1rem;line-height:1}
+.iconbtn:hover{background:var(--ink);color:var(--paper)}
+#rMain{flex:1;min-height:0;display:flex;flex-direction:column}
+.r-head{padding:24px 40px 14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px}
+.r-head h3{font-family:var(--f-serif);font-weight:600;font-size:clamp(1.5rem,3.5vw,2.1rem);margin:0;letter-spacing:.08em;line-height:1.3}
+.r-head .au{font-size:1rem;letter-spacing:.3em}
+.r-bio{flex-basis:100%;font-size:.82rem;line-height:1.8;margin:4px 0 0;padding:10px 14px;max-height:7.4em;overflow:auto;border-left:2px solid var(--ink);background:rgba(27,25,24,.04);letter-spacing:.03em}
+.r-body{flex:1;min-height:0;overflow:auto;padding:10px 40px 40px;overscroll-behavior:contain}
+.r-body .prose{max-width:40em;margin-inline:auto}
+.prose{font-family:var(--f-serif);font-size:1.06rem;line-height:2.15;letter-spacing:.05em}
+.prose p{margin:0 0 .9em;text-indent:2em;text-align:justify}
+.prose p.c{font-family:var(--f-kai);text-indent:0;text-align:center;font-size:1.12rem;letter-spacing:.12em;margin:.4em 0}
+.prose p.c.first{margin-top:1.2em}
+.prose p.c.last{margin-bottom:1.8em}
+.prose p.attr{font-family:var(--f-kai);text-indent:0;text-align:center;font-size:.9rem;opacity:.7;margin:0 0 2em;letter-spacing:.08em}
+.prose .end{text-indent:0;text-align:center;font-family:var(--f-en);letter-spacing:.5em;font-size:.8rem;opacity:.5;margin-top:2em}
+.r-foot{display:flex;justify-content:space-between;gap:12px;padding:12px 22px;border-top:1px solid var(--line)}
+.r-foot button{border:0;background:none;font-size:.82rem;letter-spacing:.18em;padding:6px 4px}
+.r-foot button:hover{text-decoration:underline;text-underline-offset:4px}
+.r-foot button:disabled{opacity:.3;cursor:default;text-decoration:none}
+.reader.dark .reader-card{background:var(--ink);color:var(--paper)}
+.reader.dark .r-top,.reader.dark .r-foot{border-color:rgba(239,238,234,.18)}
+.reader.dark .seg,.reader.dark .iconbtn{border-color:var(--paper)}
+.reader.dark .iconbtn:hover{background:var(--paper);color:var(--ink)}
+.sealed{padding:40px 40px 60px;text-align:center}
+.sealed .big{font-family:var(--f-en);font-weight:800;font-size:clamp(2rem,6vw,3.4rem);letter-spacing:.12em;margin:10px 0}
+.sealed p{letter-spacing:.14em;line-height:2.2;margin:0}
+.sealed .bars{display:grid;gap:10px;max-width:420px;margin:30px auto}
+.sealed .bars span{height:14px;background:var(--paper);opacity:.85}
+.sealed .bars span:nth-child(2){width:72%}
+.sealed .bars span:nth-child(3){width:88%}
+.sealed .bars span:nth-child(4){width:40%}
+@media (max-width:640px){
+  .reader{padding:0}
+  .reader-card{max-height:100svh;height:100svh}
+  .r-head,.r-body{padding-inline:22px}
+  .r-top{padding:12px 16px;flex-wrap:wrap}
+  .r-top .lbl{display:none}
+}
+
+/* ---------- 預購 ---------- */
+.order{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.intro{margin:18px 0 28px;font-size:.95rem;line-height:1.95}
+.intro p{margin:0 0 .7em}
+.warnline{background:var(--ink);color:var(--paper);padding:14px 18px;margin:0 0 34px;line-height:1.9}
+.timeline{list-style:none;margin:0 0 34px;padding:0;border-left:1px solid var(--ink)}
+.timeline li{position:relative;padding:0 0 22px 26px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:.55em;width:11px;height:11px;border-radius:50%;background:var(--blue);border:1px solid var(--ink)}
+.timeline li.now::before{background:var(--moon)}
+.timeline b{display:block;font-family:var(--f-en);font-weight:600;letter-spacing:.12em;font-size:1.05rem}
+.timeline span{font-size:.93rem;letter-spacing:.06em}
+.notice{border:1px solid var(--ink);padding:18px 20px;margin-bottom:18px;font-size:.93rem;line-height:1.95}
+.notice.warn{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.notice b{font-weight:700}
+.form-card{background:var(--paper);padding:clamp(26px,4.5vw,48px);box-shadow:0 30px 60px -34px rgba(27,25,24,.5);position:relative}
+.form-card h3{font-family:var(--f-serif);font-weight:600;font-size:1.3rem;letter-spacing:.08em;margin:0 0 4px}
+.form-card .sub{font-size:.82rem;letter-spacing:.2em;opacity:.65;margin:0 0 26px}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.16em;padding:4px 12px;border-radius:999px;border:1px solid var(--ink);margin-bottom:24px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.status.open i{background:#5c8a5a}
+.field{margin-bottom:20px}
+.field label{display:block;font-size:.9rem;letter-spacing:.12em;margin-bottom:6px;font-weight:500}
+.field label .req{font-size:.72rem;margin-left:6px;opacity:.6;letter-spacing:.1em;font-weight:400}
+.field input,.field select{width:100%;font:inherit;font-size:1rem;padding:11px 2px;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:0}
+.field input:focus,.field select:focus{outline:none;border-bottom-width:2px;padding-bottom:10px}
+.field .help{font-size:.78rem;opacity:.65;margin-top:5px;letter-spacing:.04em}
+.field.err input,.field.err select{border-bottom-color:#a23b2c}
+.field .msg{color:#a23b2c;font-size:.8rem;margin-top:4px;display:none}
+.field.err .msg{display:block}
+.qty{display:flex;align-items:center;gap:0;border-bottom:1px solid var(--ink);width:max-content}
+.qty button{width:40px;height:44px;border:0;background:none;font-size:1.2rem;font-family:var(--f-en)}
+.qty input{width:60px;text-align:center;border:0;padding:11px 0;-moz-appearance:textfield}
+.qty input::-webkit-inner-spin-button{-webkit-appearance:none}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:.92rem;line-height:1.8;margin:28px 0 24px;cursor:pointer}
+.check input{appearance:none;flex:none;width:20px;height:20px;border:1.5px solid var(--ink);margin:4px 0 0;display:grid;place-items:center;cursor:pointer;background:transparent}
+.check input:checked{background:var(--ink)}
+.check input:checked::after{content:"";width:5px;height:10px;border:solid var(--paper);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.check.err{color:#a23b2c}
+.submit{width:100%;justify-content:center;padding:15px;font-size:1rem}
+.submit:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.submit:disabled:hover{background:var(--ink);color:var(--white)}
+.privacy{font-size:.8rem;line-height:1.8;opacity:.75;margin:16px 0 0;letter-spacing:.03em}
+.done{display:none;text-align:center;padding:30px 0 10px}
+.done .mark{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--moon);margin-bottom:14px;font-family:var(--f-en);font-size:1.8rem}
+.done h4{font-family:var(--f-hand);font-weight:400;font-size:1.8rem;margin:0 0 10px;letter-spacing:.1em}
+.done p{font-size:.93rem;line-height:2;margin:0 0 8px}
+.done .sum{display:inline-block;text-align:left;border:1px solid var(--line);padding:12px 18px;margin:14px 0;font-size:.88rem;line-height:1.9}
+.form-card.sent form{display:none}
+.form-card.sent .done{display:block}
+.testbar{font-size:.78rem;letter-spacing:.1em;background:var(--moon);padding:8px 12px;margin-bottom:18px}
+@media (max-width:900px){.order{grid-template-columns:1fr}}
+
+/* ---------- 聯繫與感謝 ---------- */
+.credits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+.credits > div{padding:30px 28px 10px 0}
+.credits > div + div{padding-left:28px;border-left:1px solid var(--line)}
+.credits h4{font-family:var(--f-en);font-size:.78rem;letter-spacing:.3em;margin:0 0 18px;font-weight:600}
+.credits ul{list-style:none;margin:0;padding:0}
+.credits li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:.95rem;letter-spacing:.08em}
+.credits li span:first-child{opacity:.7;font-size:.86rem}
+.authors{display:flex;flex-wrap:wrap;gap:10px}
+.authors span{border:1px solid var(--ink);border-radius:999px;padding:4px 14px;font-size:.92rem;letter-spacing:.18em}
+.authors span.lead{background:var(--ink);color:var(--paper)}
+@media (max-width:860px){.credits{grid-template-columns:1fr}.credits > div + div{padding-left:0;border-left:0}}
+
+footer{padding:70px 0 50px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px}
+footer .big{font-family:var(--f-en);font-weight:800;font-size:clamp(2.6rem,9vw,6rem);line-height:.9;margin:0}
+footer .foot-title{position:relative;padding-bottom:clamp(70px,9vw,130px)}
+footer .hand{position:absolute;left:20%;top:62%;width:87%}
+footer small{font-size:.78rem;letter-spacing:.2em;opacity:.75}
+
+/* ---------- 圖片燈箱 ---------- */
+.lightbox{position:fixed;inset:0;z-index:120;background:rgba(27,25,24,.88);display:grid;place-items:center;padding:30px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.lightbox.show{opacity:1;visibility:visible}
+.lightbox img{max-height:84svh;width:auto;max-width:100%}
+.lightbox p{color:var(--paper);text-align:center;letter-spacing:.2em;font-size:.85rem;margin:14px 0 0}
+.lightbox .iconbtn{position:absolute;top:18px;right:18px;border-color:var(--paper);color:var(--paper)}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a class="brand" href="#top">EDGEWISE</a>
+  <ul>
+    <li><a href="#preface">導讀</a></li>
+    <li><a href="#book">書籍設計</a></li>
+    <li><a href="#specs">基本資訊</a></li>
+    <li class="keep"><a href="#files">作品試閱</a></li>
+    <li class="keep"><a class="cta" href="#order">預購登記</a></li>
+  </ul>
+</nav>
+
+<!-- ================= 主視覺 ================= -->
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="title-block">
+      <h1 class="title-en" aria-label="沿邊緣奔跑 EDGEWISE">EDGEWISE</h1>
+      <img class="title-hand" src="assets/title-hand.webp" alt="" aria-hidden="true">
+    </div>
+    <img class="moons" src="assets/moons.webp" alt="" aria-hidden="true">
+    <div class="v-title" aria-hidden="true">沿邊緣奔跑</div>
+    <img class="star" src="assets/star.webp" alt="" aria-hidden="true">
+    <div class="hero-row">
+      <div class="hero-cta">
+        <a class="btn" href="#files">閱讀試閱</a>
+        <a class="btn solid" href="#order">預購登記 →</a>
+      </div>
+      <div class="hero-foot" aria-label="參與作者">
+        <span>譁語</span><span>倉松</span><span>十加</span><span>艾樂</span><span>羊眠</span><span>雨夜</span><span>則倖</span><span>奧古</span>
+      </div>
+    </div>
+  </div>
+  <img class="wave" src="assets/wave.webp" alt="" aria-hidden="true">
+</header>
+
+<main>
+<!-- ================= 導讀 ================= -->
+<section class="sec" id="preface">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>PREFACE</h2><span class="zh">導讀</span></div>
+    <div class="preface">
+      <article class="sheet reveal">
+        <h3>導讀（摘錄）</h3>
+        <p class="byline">譁語・主筆</p>
+        <p>許是生來反骨，論及世界上的理所當然時，我總反射性地想到那些「理所不然」；而談到不容於世的關係時，比起「愛」，我先想到的卻是不知凡幾的「不愛」。</p>
+        <p>《Dear God》是我多年來很喜歡的劇本，裡頭三位丑角逃離精神病院後，約定好要一塊結束生命，卻在臨門一腳紛紛露怯。其中一人問，在這種時候，是不是應該打電話給誰，跟他說我很愛他。可惜這拖延策略未能奏效，他們誰都想不出可以這麼做的對象，因此只能心焦地轉而思考下一個蹩腳的理由。</p>
+        <p>這橋段荒唐逗趣，但也表現出在強調愛的世道中，很多人的一生由稱不上愛的事實與關係所構成。</p>
+        <p>在繁雜幽微的人際網路中，「不愛」與「討厭」不盡然相同。有些缺乏精確的定義，或找不到讓人聽來安心、足以棲身的詞彙。這讓我不禁想：那些難以名狀的「不愛」，會不會其實是在為「愛」讓路呢？對此，我尚無定論。不過誠如李安所說：「世上只有好問題，沒有好答案，這就是藝術要去探索的。」於是，我便以「不容於世／難以被世界理解的關係」為題，在網路上公開徵集。</p>
+        <p>這本書不尋求一條被普世認可的公理，而是以不溫順地走入良夜的姿態，溫柔也暴烈地對「不」、「容納／接納」、「理解」與「世界」提出質問。一如三個精神病患最後放棄尋死，甚至在憂慮的低處，生出了為世界帶來新生的微小希望——</p>
+        <p class="last">那或許源自薛西弗斯徒勞無功的抗爭，但我是個理性的樂觀主義者，因此更傾向說，那種叛道正是讓我們成為人的東西。那些東西時而違背理性，時而像是陽光中的塵埃，閃爍著美不可方物的光芒。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 書籍設計 ================= -->
+<section class="sec" id="book" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>BOOK DESIGN</h2><span class="zh">書籍設計</span><span class="note">點選圖片可放大</span></div>
+    <div class="gallery reveal" id="gallery" aria-roledescription="carousel" aria-label="書籍設計">
+      <div class="stage">
+        <div class="track" id="track" tabindex="0">
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="1 / 6"><button type="button" data-lb="assets/mockup-front.png" data-cap="封面設計"><img src="assets/mockup-front.png" alt="《沿邊緣奔跑 EDGEWISE》封面設計展示" loading="eager"></button></div>
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="2 / 6"><button type="button" data-lb="assets/mockup-spread.png" data-cap="封面設計"><img src="assets/mockup-spread.png" alt="《沿邊緣奔跑 EDGEWISE》封面展開設計展示" loading="lazy"></button></div>
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="3 / 6"><button type="button" data-lb="assets/bookcover.webp" data-cap="封面設計"><img src="assets/bookcover.webp" alt="《沿邊緣奔跑 EDGEWISE》封面設計" loading="lazy"></button></div>
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="4 / 6"><button type="button" data-lb="assets/contents.webp" data-cap="書中排版・目次"><img src="assets/contents.webp" alt="書中排版：目次" loading="lazy"></button></div>
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="5 / 6"><button type="button" data-lb="assets/story1.webp" data-cap="書中排版・內頁"><img src="assets/story1.webp" alt="書中排版：內頁" loading="lazy"></button></div>
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="6 / 6"><button type="button" data-lb="assets/story2.webp" data-cap="書中排版・內頁"><img src="assets/story2.webp" alt="書中排版：內頁" loading="lazy"></button></div>
+        </div>
+        <button type="button" class="nav-btn prev" id="gPrev" aria-label="上一張">←</button>
+        <button type="button" class="nav-btn next" id="gNext" aria-label="下一張">→</button>
+      </div>
+      <div class="g-cap"><span id="gCap">封面設計</span><span id="gCount">1 / 6</span></div>
+      <div class="thumbs" id="thumbs">
+        <button type="button" class="thumb" data-go="0" aria-label="第 1 張：封面設計"><img src="assets/mockup-front.png" alt="" loading="lazy"></button>
+        <button type="button" class="thumb" data-go="1" aria-label="第 2 張：封面設計"><img src="assets/mockup-spread.png" alt="" loading="lazy"></button>
+        <button type="button" class="thumb" data-go="2" aria-label="第 3 張：封面設計"><img src="assets/bookcover.webp" alt="" loading="lazy"></button>
+        <button type="button" class="thumb" data-go="3" aria-label="第 4 張：書中排版・目次"><img src="assets/contents.webp" alt="" loading="lazy"></button>
+        <button type="button" class="thumb" data-go="4" aria-label="第 5 張：書中排版・內頁"><img src="assets/story1.webp" alt="" loading="lazy"></button>
+        <button type="button" class="thumb" data-go="5" aria-label="第 6 張：書中排版・內頁"><img src="assets/story2.webp" alt="" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 基本資訊 ================= -->
+<section class="sec" id="specs" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>SPECS</h2><span class="zh">基本資訊</span></div>
+    <div class="specs reveal">
+      <div class="specs-l">
+        <h3>合本基本資訊</h3>
+
+      </div>
+      <dl>
+        <div class="row"><dt>定價</dt><dd>350元</dd></div>
+        <div class="row"><dt>規格</dt><dd>A5直式右翻書、有折口</dd></div>
+        <div class="row"><dt>封面</dt><dd>銀河紙（不上膜）</dd></div>
+        <div class="row"><dt>扉頁</dt><dd>黑色萊妮紙</dd></div>
+        <div class="row"><dt>內頁</dt><dd>100磅米道林</dd></div>
+        <div class="row"><dt>頁數</dt><dd>216頁</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 作品試閱 ================= -->
+<section class="sec" id="files" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>FILES</h2><span class="zh">作品試閱</span><span class="note">滑過作者名稱看簡介・點開檔案讀試閱</span></div>
+    <div class="files" id="fileGrid"></div>
+  </div>
+</section>
+
+<!-- ================= 預購 ================= -->
+<section class="sec" id="order" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>PRE-ORDER</h2><span class="zh">預購登記</span></div>
+    <div class="order">
+      <div class="reveal">
+        <p class="warnline">此表單為「預購」表單，並非印量調查，填寫者代表確認購買，還請留意。</p>
+        <ol class="timeline" id="timeline">
+          <li data-d="2026-12-06"><b>2026.12.06（日）</b><span>起開放填單</span></li>
+          <li data-d="2027-01-03"><b>2027.01.03（日）</b><span>收單</span></li>
+          <li data-d="2027-01-05"><b>2027.01.05（二）</b><span>開啟賣貨便賣場並通知買家下單，屆時還請您留意電子信箱及社群帳號。</span></li>
+          <li data-d="2027-01-15"><b>預計2027年1月中旬</b><span>（根據印刷廠排程）印製完成</span></li>
+          <li data-d="2027-01-25"><b>月底</b><span>出貨</span></li>
+        </ol>
+      </div>
+      <div class="form-card reveal" id="formCard">
+        <h3>2026年《沿邊緣奔跑》合本預購表單</h3>
+        <p class="intro">表單內填寫的個人資料僅為合本團隊核對及與您聯繫用，絕對不外傳。</p>
+        <div class="status" id="status"><i></i><span>讀取中</span></div>
+        <div class="testbar" id="testbar" hidden>測試模式：表單可填寫，但不會送出任何資料。</div>
+        <form id="orderForm" novalidate>
+          <div class="field" data-f="name">
+            <label for="f-name">買方姓名<span class="req">必填</span></label>
+            <input id="f-name" name="name" autocomplete="name" required>
+            <div class="msg">請填寫姓名</div>
+          </div>
+          <div class="field" data-f="email">
+            <label for="f-email">電子郵件<span class="req">必填</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+            <div class="msg">請填寫正確的電子郵件格式</div>
+          </div>
+          <div class="field" data-f="social">
+            <label for="f-social">能聯絡到您的社群帳號（備用）<span class="req">選填</span></label>
+            <input id="f-social" name="social">
+          </div>
+          <div class="field" data-f="qty">
+            <label for="f-qty">購買本數<span class="req">必填</span></label>
+            <div class="qty">
+              <button type="button" data-q="-1" aria-label="減少一本">−</button>
+              <input id="f-qty" name="qty" type="number" min="1" max="20" value="1" inputmode="numeric" required>
+              <button type="button" data-q="1" aria-label="增加一本">+</button>
+            </div>
+            <div class="msg">請填寫 1 本以上</div>
+          </div>
+          <label class="check" id="agreeWrap">
+            <input type="checkbox" id="f-agree" required>
+            <span>我已確認以上資訊無誤，且明白送出後視同購買。</span>
+          </label>
+          <button class="btn solid submit" id="submitBtn" type="submit">送出預購</button>
+        </form>
+        <div class="done" role="status" aria-live="polite">
+          <div class="mark">✓</div>
+          <h4>已送出</h4>
+          <div class="sum" id="summary"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 聯繫與感謝 ================= -->
+<section class="sec" id="credits" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>CREDITS</h2><span class="zh">聯繫與感謝</span></div>
+    <div class="credits reveal">
+      <div>
+        <h4>聯繫窗口</h4>
+        <ul>
+          <li><span>聯繫窗口</span><span>則倖</span></li>
+          <li><span>聯繫方式</span><span><a href="mailto:idontknow1022@gmail.com">idontknow1022@gmail.com</a></span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>感謝名單</h4>
+        <ul>
+          <li><span>封面設計與內頁排版</span><span>新御</span></li>
+          <li><span>印刷單位</span><span>百瑞</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>參與作者</h4>
+        <div class="authors">
+          <span class="lead">譁語（主揪）</span><span>倉松</span><span>十加</span><span>艾樂</span><span>羊眠</span><span>雨夜</span><span>則倖</span><span>奧古</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="foot-title"><p class="big">EDGEWISE</p><img class="hand" src="assets/title-hand.webp" alt="沿邊緣奔跑"></div>
+  <small>《沿邊緣奔跑》合本團隊</small>
+</footer>
+
+<!-- 試閱視窗 -->
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="rTitle">
+  <div class="reader-card">
+    <div class="r-top">
+      <span class="fileno" id="rNo">FILE 01</span>
+      <span class="sp"></span>
+      <button class="iconbtn" type="button" id="rClose" aria-label="關閉">✕</button>
+    </div>
+    <div id="rMain"></div>
+    <div class="r-foot">
+      <button type="button" id="rPrev">← 上一份檔案</button>
+      <button type="button" id="rNext">下一份檔案 →</button>
+    </div>
+  </div>
+</div>
+
+<!-- 圖片燈箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大">
+  <button class="iconbtn" type="button" aria-label="關閉">✕</button>
+  <figure style="margin:0"><img alt=""><p></p></figure>
+</div>
+
+<script>
+/* ============================================================
+   一、預購表單設定（詳見 README.md）
+   ============================================================ */
+const FORM_CONFIG = {
+  // Google 表單的送出網址：把表單網址結尾的 /viewform 換成 /formResponse
+  // 例如 https://docs.google.com/forms/d/e/1FAIpQL.../formResponse
+  action: "https://docs.google.com/forms/d/e/1FAIpQLScAJAOnmfGatkd_CVrLr_SqPWbdLtrR3hDMsl5QnyAeA3svrQ/formResponse",
+  // 每個欄位對應的 entry 編號（用「取得預先填入的連結」查）
+  fields: {
+    name:   "entry.1867369957",
+    email:  "entry.503310788",
+    social: "entry.1116992764",
+    qty:    "entry.1356834001",
+    agree:  ""                 // 若 Google 表單也有「確認」題，填它的 entry 編號；沒有就留空
+  },
+  agreeValue: "我已確認以上資訊無誤，且明白送出後視同購買。",
+  opens:  "2026-12-06T00:00:00+08:00",   // 開放填單（台灣時間）
+  closes: "2027-01-03T23:59:59+08:00"    // 收單（台灣時間）
+};
+
+/* ============================================================
+   二、作品資料：要改文字、補試閱，改這裡就好
+   段落開頭加「@c 」＝置中標楷體；「@a 」＝置中小字出處
+   ============================================================ */
+const STORIES = [
+  { title:"以馬內利", author:"譁語",
+    bio:"譁語，INTJ。常年在海外飄蕩的孤僻仔，性別認同成謎。\n種族認同是科米蛙和五十二赫茲鯨魚，想找到愛的各種形式與定義。",
+    text:[
+"明天是一年一度的聖子布施日，也是他的大限之日。",
+"那是所有光明教信徒畢生夢想親眼見證的場景：朝布道後，手持聖杖的聖子領隊走出禮拜堂，國王身著繡滿金絲線的軍禮服，手捧先賢頭骨製成的聖缽，皇室成員及數以百計的教廷成員緊跟在後。沿光明神廟最富盛名的尖塔陰影稜線，一行人魚貫而行，在影子末端闊步踏入陽光之中，象徵投入光明神慈愛的懷抱。隨後，一身淨白的主教們圍著噴泉繞行，禮冠如在春宮中心開出了花，在正午日照最盛的時刻，在場神職人員齊聲吟詠聖歌，祈求上蒼慈憫，賜福大陸眾生。",
+"與此同時，千米之外的斷頭台上演著他盛大的獨角戲。",
+"不曉得是否教廷有意殺雞儆猴，才在如斯重要的日子，不解風情地將他的「罪行」昭示於眾目睽睽之下；虔誠的教徒也可能為此申辯，稱光明神在上，憐憫眾生生來身負原罪，縱是他這般罪大惡極之徒，也值得在生命的最後得到救贖。",
+"流傳市井的歌謠只是人云亦云的產物，連他的真名都不知曉，卻能輕易將他描繪成謊話連篇、道德淪喪，慣以花言巧語誘騙男女、藉此得到趣味的淫穢神父。罪不容誅的是，他色膽包天，不僅讓神的教誨在各種淫行中蒙羞，甚且懷抱僭越之心，意圖褻瀆高位者。",
+"不。亞當想，朝鼻尖的布料深吸一口氣。他只是愛上了一個人，一個全世界最需要愛的人。"
+  ]},
+  { title:"親愛なるアネモネへ", author:"倉松",
+    bio:"上班校稿寫文案，下班寫小說也寫散文的文字創作者。",
+    text:[
+"家裡院子裡那棵亞莫威德在搬來後新種的櫻花樹，在荷芬出生之後又花落花開了好多次。",
+"今年是第十七次。",
+"那個在花季出生的女孩，即將要穿上禮服跟她喜歡的對象結婚了。",
+"卡里弗在二樓書房整理他的抽屜，放滿他的女孩這些年來各種節日寫給他的卡片的那格。",
+"他一張一張拿出來，一張一張仔細看完。",
+"就在他感到有些肩頸痠疼，伸了個懶腰時，他眼角餘光突然瞄到，有一疊信紙被夾在兩層抽屜的隔板間。",
+"看起來是已經有點久的紙張，不像荷芬的每一張卡片他都請亞莫威德施了保存魔法那樣，這信看起來有些泛黃、脆弱。",
+"他小心翼翼地將它們從夾層中抽了出來，攤開來想要看看是什麼時，一個物品從紙張間滑落。",
+"是一個刺繡的護身符。",
+"卡里弗張大了眼睛，一瞬間動作僵住，護符就這樣輕輕地落了地。"
+  ]},
+  { title:"被愛妄想症", author:"十加",
+    bio:"脆弱外星人。害怕寂寞卻又渴求孤獨的矛盾者。\n時常只想逃到無人島或成為山頂洞人、想回到只有紙筆交流的無網路世界。覺得解讀人類非常困難。但仍舊，無可自拔地愛著身邊閃亮的靈魂。\n睡前總是思考存在的意義，最後想到失眠。\n喜歡的音樂可以重複播放一整個星期，閒暇空檔都聽。\n養樂多一杯接著一杯。\n希望可以寫出讓小眾族群覺得被理解、被看到的故事。",
+    text:[
+"我們究竟是什麼關係？",
+"我低下頭不敢再看他，只是望著沾有油脂的紙袋。",
+"如今說不出任何話的人是我。",
+"他也是這樣的嗎？喉嚨緊鎖，想要表達卻發不出聲。",
+"我沒有辦法給出任何承諾、沒有辦法回應他的情感，這是已知的事實。可是心裡那種想要珍惜他的心意也是不可忽視的。",
+"我們這樣算什麼呢？",
+"那些不曾說出口的願望、對於不想孤老終身的懼怕，還有真心希望能夠維繫與他的關係的真心……",
+"要說什麼，能說什麼呢？",
+"我看著他，他也看著我。直到我的雙眼匯積淚水，眨眼便會掉落。",
+"曾幾何時，我對他的感受已經超越面對需要照顧的小弟弟那般的感受了。不，甚至更需要照顧的，其實是我。",
+"在我還未理解自己在做什麼以前，我的手已經像有自己的意志一般伸向他，輕輕覆上他的左手。那和方才不小心相觸時的感受完全不同。此刻的我是完全自願的，且這樣的觸碰並無任何暗示性質，就只是存在著，他肌膚的溫度緩緩渡到我的手心。",
+"我的視線仍然緊黏在紙袋上，直到他用空出的另一隻手輕拍了拍我的肩頭。",
+"〔我好像懂了。〕",
+"我抬眼，對上他淺淺的笑容。"
+  ]},
+  { title:"秋水仙", author:"艾樂",
+    bio:"矛盾糾結但是沒有選擇恐懼症，自我認同是毛玻璃，挑剔且脆弱。\n湯圓要吃甜的，一沐日大推荔枝烏龍加粉粿。\n請閱讀到這裡的人都去看《午夜彌撒》。",
+    text:[
+"@c 給我親愛的莫子維，這封信件將不會寄出。",
+"漆黑墨點被吸進紙張，沿著紙漿紋路蜿蜒擴散，像是心臟收縮、擠壓，血液衝上微血管時肺葉延展，又漸趨平靜般，經歷一場安靜的高潮與凋謝。",
+"莫桑特意選了吸水率最高的那款信紙，花了不少錢，就是想好好欣賞字句暈染出細碎毛邊的模樣。她滿足了，紙上還空白大半，周圍裝飾著藤蔓壓紋，仔細一看像是爬牆虎、或是葡萄。",
+"就算沒有信仰，也能看出這是什麼主基督書局的周邊商品。",
+"浪費的話會遭天譴嗎。從鼻腔裡發出幾聲不明輕哼，她繼續緩慢地動起了筆。"
+  ]},
+  { title:"所以黃寧", author:"羊眠",
+    bio:"想在塔拉河泛舟一百次。想養一隻叫浦登玄兒的鼯鼠。願人人都能遇見自己的拉祖米欣。",
+    text:[
+"第一次見到黃寧，是他將要入學之前，北區迎新時候的事了。學姊們不知怎麼搞的，選了一家又悶又窄的早午餐店，一群人拘謹地縮在二樓喝飲料，誰也不願意在交流環節率先打破沉默。當時第一個舉手發言（對，舉手——他以為是在上課啊）的就是黃寧，皮膚白白、有點杏眼的男生。他說學姊，通識課的學分怎麼算？有人提問，學姊肉眼可見地鬆了一口氣，然後其他人也就自然而然地開始說話了。",
+"黃寧。黃寧在自我介紹的時候有點困窘，因為他畢業於一所非常有名的高中，有名到每個人不禁懷疑他為什麼沒考上其他更好的大學的地步。不過當然，沒人真的發問。那天迎新回家，他一個人坐在電腦前打手槍，對大學生活不期不待，腦海裡卻浮現黃寧那張帶著忐忑、絕望與一點點難以描述的渴求的臉。開學後黃寧立刻進了系學會，辦過幾次活動（他懷疑自己是怎麼知道的），除此之外，他實在想不起來這個人還做過些什麼。",
+"啊，對了，黃寧上課總喜歡坐在教室最左側兩排，從前面數來第三個的位置吧。倒沒有刻意去記，只是為了確保前座有人擋著，自己時常主動坐到他的後方或斜後方——那是一個很認真的人，會隨著教授的講授頻頻點頭或眉心深鎖，他曾經好奇過總是這種表情的人都怎麼打手槍呢。"
+  ]},
+  { title:"沒有如果", author:"雨夜",
+    bio:"冷氣辦公室角落碎碎念ㄉ脆弱厭世社畜麻鼠\n閱讀復健中，最近正在努力嘗試找回對文字的熱忱\n2026年私心最喜歡的一句歌詞是「欠けた花も全部愛しながら」",
+    text:[
+"方誠序說不上為什麼自己變得這麼彆扭。也許是因為同樣的習慣舉動，讓他在內心私自地認為女孩也會是他『這邊』的人。他們可能一樣文靜，一樣沉默，一樣羞澀.......他在日復一日中，透過眼角餘光的半透明倒影暗中尋找他們的相似之處，彷彿無聲地建立起了相似的頻率。他總是在等待，等待一個足夠好的契機。",
+"他曾想像過會不會有那麼一天，當他和女孩各自拿出書本時，他會發現兩人拿到同一位作者的書，就像二元一次方程式終於解出正確的Ｘ與Ｙ。這時他就可以鼓起勇氣轉向她說出那句「真巧啊。」",
+"但世間上意外總比巧合多。或者說，從選擇等待巧合降臨的那一刻，就早已說明了他的懦弱。"
+  ]},
+  { title:"Soundmate", author:"則倖",
+    bio:"偶爾寫字的社畜，厭人不厭世，夢想是不用運動就會瘦，不必工作就有錢。",
+    text:[
+"火熄煙盡，華麗的墜落，優美的崩解，曲調轉為圓舞曲般的氛圍。燈一滅，背景消散，舞台緩緩升高，寬敞演奏廳內擠滿聽眾，聚光燈重新亮起，勾勒出台上兩人以及背後一整支近百人的交響樂團。這是狂歡的場合，在酒神引領下，乘著澎湃樂音朝密林馳騁而去。高潮近在眼前。她想起曾聽過渡鴉這類鳥兒一生只認定一位伴侶，並會藉由跳『雙人舞』來鞏固心意。渡鴉伴侶會在高空進行完全一致的飛行，竄升、俯衝、側翻、急轉，活成彼此的鏡像。她嫉妒牠們握有選擇的權利。到頭來她的肉體與心靈、本能與理智，沒一樣真正屬於她。"
+  ]},
+  { title:"頌歌·宇宙·愛", author:"奧古",
+    bio:"走在辯證與存在旅途上的普通人類。",
+    text:[
+"@c 愛啊！愛啊。",
+"@c 完整了人們充滿缺憾的生命，",
+"@c 愛，無所不在。",
+"無名氏。摘自《愛的頌歌》。地球年・西元時期，年代不詳。",
+"「愛」這個詞彙說來神奇。",
+"現在的人類可以透過看過去的歷史記載約略知曉，「愛」曾經是地球年—西元時期間談論人與人關係最終模樣的主流說法。",
+"那時的人類歌頌著愛是恆久忍耐又有恩慈，是浪漫，是足以克服一切難關的鑰匙，各種愛能夠串連起人與人之間的關係，或者能夠包容萬物，甚至有詩文描述愛情遠超於生命，足以創造出和平的世界。",
+"不過，即使如神話般存在的愛，也有迎來終結之時。",
+"這是百年以前所發生的事件，從《智人的宇宙遷徙》中可以讀取相關的知識。",
+"書中粗略紀錄著已經鮮為人知的故事。"
+  ]},
+  { secret:true }
+];
+
+/* ============================================================
+   以下為程式，一般不需要修改
+   ============================================================ */
+const $ = (s, el=document) => el.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad = n => String(n).padStart(2,'0');
+
+
+/* 導覽列 */
+const nav = $("#nav");
+addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 40), {passive:true});
+
+/* 進場動畫 */
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }), {threshold:.12}) : null;
+function observeReveal(){ document.querySelectorAll(".reveal:not(.in)").forEach(el => io ? io.observe(el) : el.classList.add("in")); }
+
+/* 檔案夾 */
+const grid = $("#fileGrid");
+grid.innerHTML = STORIES.map((s,i) => {
+  const no = pad(i+1);
+  if(s.secret) return `
+  <article class="folder secret reveal" tabindex="0" data-i="${i}" aria-label="檔案 ${no}：《？？？》，不開放試閱">
+    <span class="tab">FILE ${no}</span><span class="peek"></span>
+    <div class="body">
+      <span class="no">${no}</span>
+      <h3>《？？？》</h3>
+      <span class="who" style="border:0">？？？</span>
+      <span class="classified">CLASSIFIED<small>機密</small></span>
+      <div class="open-hint"><span>本篇不開放試閱</span><span class="arr">→</span></div>
+    </div>
+  </article>`;
+  return `
+  <article class="folder reveal" tabindex="0" data-i="${i}" aria-label="檔案 ${no}：〈${esc(s.title)}〉${esc(s.author)}，開啟試閱">
+    <span class="tab">FILE ${no}</span><span class="peek"></span>
+    <div class="body">
+      <span class="no">${no}</span>
+      <h3>《${esc(s.title)}》</h3>
+      <button type="button" class="who" aria-label="${esc(s.author)} 的作者簡介">${esc(s.author)}
+        <span class="bio" role="tooltip"><b>ABOUT THE AUTHOR</b>${esc(s.bio).replace(/\n/g,"<br>")}</span>
+      </button>
+      <div class="open-hint"><span>${s.text ? "開啟檔案・閱讀試閱" : "試閱（待補）"}</span><span class="arr">→</span></div>
+    </div>
+  </article>`;
+}).join("");
+
+grid.addEventListener("click", e => {
+  const who = e.target.closest(".who");
+  if(who){ e.stopPropagation(); document.querySelectorAll(".who.open").forEach(w => w!==who && w.classList.remove("open")); who.classList.toggle("open"); return; }
+  if(e.target.closest(".bio")) return;
+  const f = e.target.closest(".folder"); if(f) openReader(+f.dataset.i);
+});
+grid.addEventListener("keydown", e => {
+  const f = e.target.closest(".folder");
+  if(f && e.target === f && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); openReader(+f.dataset.i); }
+});
+document.addEventListener("click", e => { if(!e.target.closest(".who")) document.querySelectorAll(".who.open").forEach(w => w.classList.remove("open")); });
+
+/* 試閱視窗 */
+const reader = $("#reader"), rMain = $("#rMain");
+let cur = 0, lastFocus = null;
+
+function paraHTML(t, idx, arr){
+  if(t.startsWith("@c ")){
+    const prev = arr[idx-1]||"", next = arr[idx+1]||"";
+    const cls = ["c", prev.startsWith("@c ")?"":"first", next.startsWith("@c ")||next.startsWith("@a ")?"":"last"].join(" ").trim();
+    return `<p class="${cls}">${esc(t.slice(3))}</p>`;
+  }
+  if(t.startsWith("@a ")) return `<p class="attr">${esc(t.slice(3))}</p>`;
+  return `<p>${esc(t)}</p>`;
+}
+function renderReader(){
+  const s = STORIES[cur], no = pad(cur+1);
+  $("#rNo").textContent = "FILE " + no;
+  reader.classList.toggle("dark", !!s.secret);
+  if(s.secret){
+    rMain.innerHTML = `<div class="sealed">
+      <p style="font-size:.8rem;opacity:.6">FILE ${no}</p>
+      <div class="big">CLASSIFIED</div>
+      <h3 id="rTitle" style="font-family:var(--f-serif);font-weight:600;letter-spacing:.1em">《？？？》？？？</h3>
+      <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <p>本篇不開放試閱。</p></div>`;
+  }else{
+    const body = s.text
+      ? `<div class="prose">${s.text.map(paraHTML).join("")}<p class="end" aria-hidden="true">— ✦ —</p></div>`
+      : `<div class="prose"><p class="c first last" style="opacity:.7">（待補）</p></div>`;
+    rMain.innerHTML = `
+      <div class="r-head"><h3 id="rTitle">《${esc(s.title)}》</h3><span class="au">${esc(s.author)}</span>
+        <p class="r-bio">${esc(s.bio).replace(/\n/g,"<br>")}</p></div>
+      <div class="r-body" id="rBody" tabindex="0">${body}</div>`;
+  }
+  $("#rPrev").disabled = cur===0;
+  $("#rNext").disabled = cur===STORIES.length-1;
+  const rb = $("#rBody"); if(rb){ rb.scrollTop = 0; }
+}
+function openReader(i){
+  cur = i; lastFocus = document.activeElement; renderReader();
+  reader.classList.add("show"); document.body.style.overflow="hidden";
+  setTimeout(()=>$("#rClose").focus(), 50);
+}
+function closeReader(){ reader.classList.remove("show"); document.body.style.overflow=""; if(lastFocus) lastFocus.focus(); }
+$("#rClose").onclick = closeReader;
+reader.addEventListener("click", e => { if(e.target===reader) closeReader(); });
+$("#rPrev").onclick = () => { if(cur>0){ cur--; renderReader(); } };
+$("#rNext").onclick = () => { if(cur<STORIES.length-1){ cur++; renderReader(); } };
+
+/* 圖片燈箱 */
+const lb = $("#lightbox");
+document.querySelectorAll("[data-lb]").forEach(b => b.addEventListener("click", () => {
+  lastFocus = b; $("img", lb).src = b.dataset.lb; $("img", lb).alt = b.dataset.cap; $("p", lb).textContent = b.dataset.cap;
+  lb.classList.add("show"); document.body.style.overflow="hidden"; $("button", lb).focus();
+}));
+function closeLb(){ lb.classList.remove("show"); document.body.style.overflow=""; if(lastFocus) lastFocus.focus(); }
+lb.addEventListener("click", e => { if(e.target.tagName!=="IMG") closeLb(); });
+
+document.addEventListener("keydown", e => {
+  if(e.key==="Escape"){ if(lb.classList.contains("show")) closeLb(); else if(reader.classList.contains("show")) closeReader(); }
+  if(reader.classList.contains("show") && !e.target.closest("input")){
+    if(e.key==="ArrowLeft") $("#rPrev").click();
+    if(e.key==="ArrowRight") $("#rNext").click();
+  }
+});
+
+/* ============================================================
+   預購表單
+   ============================================================ */
+const form = $("#orderForm"), card = $("#formCard"), btn = $("#submitBtn");
+const testMode = location.hash === "#test";
+const now = new Date(), opens = new Date(FORM_CONFIG.opens), closes = new Date(FORM_CONFIG.closes);
+let state = now < opens ? "before" : now > closes ? "after" : "open";
+if(testMode) $("#testbar").hidden = false;
+
+(function setStatus(){
+  const st = $("#status"), txt = $("span", st);
+  if(state==="open"){ st.classList.add("open"); txt.textContent = "開放填單中"; }
+  else if(state==="before"){ txt.textContent = "2026.12.06（日）開放填單"; }
+  else { txt.textContent = "已收單"; }
+  const canSubmit = state==="open" || testMode;
+  btn.disabled = !canSubmit;
+  btn.textContent = canSubmit ? "送出預購" : (state==="before" ? "12.06（日）開放填單" : "已截止");
+  /* 時間軸：標出目前進度 */
+  const items = [...document.querySelectorAll("#timeline li")];
+  let idx = -1; items.forEach((li,i) => { if(new Date(li.dataset.d+"T00:00:00+08:00") <= now) idx = i; });
+  if(items[idx+1]) items[idx+1].classList.add("now");
+})();
+
+$(".qty").addEventListener("click", e => {
+  const b = e.target.closest("button"); if(!b) return;
+  const inp = $("#f-qty"); inp.value = Math.min(20, Math.max(1, (+inp.value||1) + (+b.dataset.q)));
+});
+
+function validate(){
+  let ok = true;
+  const v = id => $("#f-"+id).value.trim();
+  const set = (f, bad) => { form.querySelector(`[data-f="${f}"]`).classList.toggle("err", bad); if(bad) ok = false; };
+  set("name", !v("name"));
+  set("email", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("email")));
+  set("qty", !(+v("qty") >= 1));
+  const ag = $("#f-agree").checked; $("#agreeWrap").classList.toggle("err", !ag); if(!ag) ok = false;
+  return ok;
+}
+form.addEventListener("input", e => { const f = e.target.closest(".field"); if(f) f.classList.remove("err"); if(e.target.id==="f-agree") $("#agreeWrap").classList.remove("err"); });
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if(btn.disabled) return;
+  if(!validate()){ const first = form.querySelector(".err input, .check.err input"); if(first) first.focus(); return; }
+  const data = { name:$("#f-name").value.trim(), email:$("#f-email").value.trim(), social:$("#f-social").value.trim(), qty:$("#f-qty").value };
+  btn.disabled = true; btn.textContent = "送出中";
+  try{
+    if(!testMode){
+      if(!FORM_CONFIG.action) throw new Error("尚未設定 Google 表單送出網址");
+      const body = new URLSearchParams();
+      for(const k in data) if(FORM_CONFIG.fields[k]) body.append(FORM_CONFIG.fields[k], data[k]);
+      if(FORM_CONFIG.fields.agree) body.append(FORM_CONFIG.fields.agree, FORM_CONFIG.agreeValue);
+      await fetch(FORM_CONFIG.action, { method:"POST", mode:"no-cors", body });
+    }
+    $("#summary").innerHTML = `姓名：${esc(data.name)}<br>電子郵件：${esc(data.email)}<br>${data.social?`社群帳號：${esc(data.social)}<br>`:""}購買本數：${esc(data.qty)} 本`;
+    card.classList.add("sent");
+    card.scrollIntoView({behavior:"smooth", block:"center"});
+  }catch(err){
+    btn.disabled = false; btn.textContent = "送出預購";
+    const n = document.createElement("p"); n.className = "privacy"; n.style.color = "#a23b2c"; n.style.opacity = 1;
+    n.textContent = "送出失敗（" + err.message + "）。請稍後再試，或聯繫則倖。";
+    form.appendChild(n); setTimeout(()=>n.remove(), 8000);
+  }
+});
+
+/* 書籍設計幻燈片 */
+(function(){
+  const track = $("#track"); if(!track) return;
+  const slides = [...track.children], thumbs = [...document.querySelectorAll("#thumbs .thumb")];
+  let idx = 0;
+  const go = i => { i = Math.max(0, Math.min(slides.length-1, i)); track.scrollTo({left: slides[i].offsetLeft, behavior:"smooth"}); };
+  const update = i => {
+    idx = i;
+    $("#gCount").textContent = (i+1) + " / " + slides.length;
+    $("#gCap").textContent = $("button", slides[i]).dataset.cap;
+    thumbs.forEach((t,k) => t.setAttribute("aria-current", k===i));
+    $("#gPrev").disabled = i===0; $("#gNext").disabled = i===slides.length-1;
+    const t = thumbs[i], box = $("#thumbs");
+    if(t) box.scrollTo({left: t.offsetLeft - box.clientWidth/2 + t.clientWidth/2, behavior:"smooth"});
+  };
+  let raf; track.addEventListener("scroll", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => {
+    const i = Math.round(track.scrollLeft / track.clientWidth); if(i!==idx) update(i); }); }, {passive:true});
+  $("#gPrev").onclick = () => go(idx-1);
+  $("#gNext").onclick = () => go(idx+1);
+  thumbs.forEach((t,k) => t.onclick = () => go(k));
+  track.addEventListener("keydown", e => { if(e.key==="ArrowLeft"){ e.preventDefault(); go(idx-1);} if(e.key==="ArrowRight"){ e.preventDefault(); go(idx+1);} });
+  addEventListener("resize", () => track.scrollTo({left: slides[idx].offsetLeft}));
+  update(0);
+})();
+
+observeReveal();
+</script>
+</body>
+</html>
